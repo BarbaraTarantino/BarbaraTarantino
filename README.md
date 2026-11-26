@@ -1,67 +1,106 @@
 # Barbara Tarantino, Ph.D.
 
-Computational Biology • Causal Machine Learning • Structural Evaluation of AI Models
+Statistical Methodology • AI Evaluation • Causal Inference • Computational Biology
 
-Postdoctoral Researcher in Causal Machine Learning and Computational Biology  
-Department of Statistics and Applied Mathematics, University of Pavia
-
----
-
-## Profile
-
-I am a researcher working at the intersection of **causal inference**, **machine learning**, and **computational biology**.
-
-My research focuses on developing methodological frameworks that combine structural causal modeling with deep learning to improve the interpretability, robustness, and scientific validity of AI models applied to biological systems.
-
-In particular, I develop methods for:
-
-- **causal structure learning**
-- **hybrid deep–causal modeling**
-- **structural evaluation of machine learning models**
-- **mechanistic interpretation of AI systems in biology**
+Postdoctoral Researcher at the SAFE AI Laboratory, University of Pavia.
 
 ---
 
-## Research Software
+## About
 
-### Structural Causal Modeling
+I am a researcher working at the intersection of **statistical methodology, AI evaluation, and computational biology**, with a background in structural equation modeling and causal inference.
 
-**SEMdeep**  
-Hybrid framework integrating deep neural networks with Structural Equation Models.  
-CRAN: https://cran.r-project.org/package=SEMdeep
+My research focuses on developing statistically principled methods and computational tools for assessing AI systems, with particular emphasis on measurement validity, robustness, generalization, and the influence of evaluation design on scientific conclusions.
 
-### Structural Evaluation of AI Models
-
-**ISAAC (in development)**  
-Intervention-based framework for evaluating machine learning models through controlled perturbations of biological inputs.
-
-Current application:  
-- transcription factor binding prediction from DNA sequences
-
-Repository:  
-https://github.com/BarbaraTarantino/isaac-xai-tf
-
-### Teaching Resources
-
-**AI for Genomic Data Science**
-
-Graduate-level course covering machine learning and deep learning methods for biomedical and genomic data, including reproducible tutorials and notebooks.
-
-Repository:  
-https://github.com/BarbaraTarantino/AI-for-Genomic-Data-Science
+My broader methodological interests include multivariate statistics, Bayesian modeling, causal structure learning, and the integration of domain knowledge into statistical learning and AI assessment.
 
 ---
 
-## Research Areas
+## Selected Research Projects
 
-Causal Inference • Structural Equation Modeling • Hybrid Deep–Causal Architectures  
-Machine Learning for Molecular and Cellular Systems  
-Mechanistic and Structural Evaluation of AI Models
+### Statistical Methodology & Scientific Software
+
+**[SEMgraph](https://github.com/fernandoPalluzzi/SEMgraph)**
+
+Open-source R package for causal network inference and high-dimensional data analysis using Structural Equation Models (SEMs).
+
+Related methodological and software contributions include:
+
+- **SEMgsa** — Topology-based pathway enrichment analysis.
+- **SEMtree** — Tree-based structure learning with structural equation models.
+- **SEMbap** — Covariance structure learning and confounding adjustment.
+- **SEMdag** — Directed acyclic graph learning through node and layer ordering.
+
+[CRAN](https://cran.r-project.org/package=SEMgraph) |
+[GitHub](https://github.com/fernandoPalluzzi/SEMgraph)
+
+**[SEMdeep](https://github.com/BarbaraTarantino/SEMdeep)**
+
+Statistical learning framework integrating structural equation models with machine learning and deep neural networks for graph-informed predictive modeling.
+
+[CRAN](https://cran.r-project.org/package=SEMdeep) |
+[GitHub](https://github.com/BarbaraTarantino/SEMdeep)
+
+### Bayesian Modeling & Time-Series Analysis
+
+**Bayesian Time-Varying Autoregressive Models**
+
+Bayesian statistical modeling of temporal dynamics, time-varying parameters, and uncertainty, with applications to epidemiological data.
+
+[Publication — Biometrical Journal](https://doi.org/10.1002/bimj.202200054)
+
+### AI Evaluation & Model Reliability
+
+**ISAAC — Prior-Aligned Structural Sensitivity Auditing**
+
+Statistical auditing framework for evaluating AI models beyond predictive accuracy through domain-informed input transformations, structural sensitivity analysis, and comparative model assessment.
+
+- **[ISAAC-DTI](https://github.com/BarbaraTarantino/isaac-dti)** — Structural auditing of drug–target interaction models, including Python implementation, reproducible statistical analyses, multi-seed experiments, and notebooks supporting the published study in *Artificial Intelligence in the Life Sciences* (2026).
+- **[ISAAC-TF](https://github.com/BarbaraTarantino/isaac-xai-tf)** — Application of structural sensitivity auditing to transcription factor binding prediction.
+
+**I-SAFE — Wasserstein Coherence Metrics**
+
+Statistical methodology for assessing the structural reliability of scientific AI models through optimal transport, distributional comparisons, and domain-informed transformations.
+
+[Preprint](https://arxiv.org/abs/2605.21731)
+
+**Single-Cell Perturbation Prediction**
+
+Statistical evaluation of high-dimensional biological predictions, investigating how reference selection, baseline specification, and evaluation design influence model comparisons and scientific conclusions.
+
+### Teaching & Reproducible Research
+
+**[AI for Genomic Data Science](https://github.com/BarbaraTarantino/AI-for-Genomic-Data-Science)**
+
+Graduate-level teaching resources covering statistical learning, machine learning, and deep learning for biomedical and genomic data, including reproducible computational tutorials and notebooks.
 
 ---
 
-## Contact
+## Research Interests
 
-LinkedIn: https://www.linkedin.com/in/barbara-t  
-ORCID: https://orcid.org/0000-0001-6384-2561  
-Email: barbara.tarantino@unipv.it
+- **Statistical Methodology:** Statistical inference, multivariate and high-dimensional statistics, structural equation modeling, Bayesian methods, and time-series analysis.
+- **Causal Inference:** Causal structure learning, graphical models, covariance modeling, and confounding adjustment.
+- **AI Evaluation:** Measurement validity, benchmarking, robustness, generalization, sensitivity analysis, and distributional comparisons.
+- **Computational Biology:** Biological networks, genomics, transcriptomics, drug–target interactions, and single-cell perturbation prediction.
+- **AI Safety:** Statistical foundations of reliable AI evaluations and evidence-based risk assessment.
+
+---
+
+## Technical Expertise
+
+**Statistical Methods:** Statistical inference, structural equation models, Bayesian modeling, graphical models, resampling, sensitivity analysis, and optimal transport.
+
+**Machine Learning:** Predictive modeling, deep learning, graph-based learning, model auditing, and AI evaluation.
+
+**Scientific Computing:** R, Python, PyTorch, scikit-learn, Bioconductor, Git/GitHub, and Linux.
+
+**Research Software:** Open-source statistical software development, reproducible analytical workflows, and computational experimentation.
+
+---
+
+## Publications & Contact
+
+- [Google Scholar](https://scholar.google.com/citations?user=tR4KUwIAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/barbara-t/)
+- [ORCID](https://orcid.org/0000-0001-6384-2561)
+- Email: barbara.tarantino@unipv.it
