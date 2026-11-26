@@ -47,7 +47,8 @@ Statistical learning framework integrating structural equation models with machi
 
 Bayesian statistical modeling of temporal dynamics, time-varying parameters, and uncertainty, with applications to epidemiological data.
 
-[Publication — Biometrical Journal](https://doi.org/10.1002/bimj.202200054)
+[Publication — Biometrical Journal](https://doi.org/10.1002/bimj.202200054) |
+[GitHub](https://github.com/BarbaraTarantino/BAYES_DynPoisson)
 
 ### AI Evaluation & Model Reliability
 
