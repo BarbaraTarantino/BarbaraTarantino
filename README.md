@@ -1,6 +1,6 @@
 # Barbara Tarantino, Ph.D.
 
-Statistical Methodology • AI Evaluation • Causal Inference • Computational Biology
+AI Evaluation & Technical AI Safety · Statistics & Causal Inference · Computational Biology
 
 Postdoctoral Researcher at the SAFE AI Laboratory, University of Pavia.
 
